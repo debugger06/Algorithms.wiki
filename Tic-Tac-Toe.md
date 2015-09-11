@@ -10,4 +10,4 @@ Implemented a probabilistic strategy.
     * Start another tournament and plot the new histogram of wins and draws.
 
 **Result and Analysis:**
-
+![](https://www.dropbox.com/s/2582l8ywp5kbkgv/Screen%20Shot%202015-09-11%20at%2002.43.01.png?dl=0)
